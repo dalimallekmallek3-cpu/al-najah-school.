@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Al Najah Private School</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Tahoma, Arial, sans-serif; }
+    body { background: #f8f9fa; color: #333; }
+    a { text-decoration: none; color: inherit; }
+
+    /* الشريط العلوي */
+    header { background: #fff; border-bottom: 1px solid #e5e7eb; padding: 12px 5%; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .logo { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: bold; color: #1f2937; }
+    .logo-icon { width: 36px; height: 36px; background: #2bbbad; border-radius: 8px; display: inline-block; }
+    .top-btns { display: flex; gap: 8px; align-items: center; }
+    .btn { padding: 7px 14px; border-radius: 20px; font-size: 13px; font-weight: bold; color: #fff; }
+    .btn-dark { background: #1e2330; }
+    .btn-teal { background: #38b2ac; }
+    .btn-yellow { background: #ecc94b; color: #1f2937; }
+
+    /* قائمة الروابط */
+    nav { margin-top: 12px; display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; color: #4b5563; }
+    nav a.active, nav a:hover { color: #38b2ac; font-weight: bold; }
+
+    /* البانر العلوي */
+    .hero {
+      background: linear-gradient(rgba(18, 60, 68, 0.85), rgba(18, 60, 68, 0.85)),
+                  url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80') center/cover;
+      color: #fff;
+      text-align: center;
+      padding: 55px 20px;
+    }
+    .hero h1 { font-size: 32px; margin-bottom: 8px; }
+    .hero p { font-size: 15px; opacity: 0.9; }
+
+    /* شريط النتائج */
+    .results-count { text-align: center; padding: 20px; font-size: 15px; color: #4b5563; }
+
+    /* المحتوى الرئيسي */
+    .container { display: flex; gap: 24px; max-width: 1200px; margin: 0 auto 40px; padding: 0 20px; }
+
+    /* القائمة الجانبية للفلترة */
+    aside { width: 260px; flex-shrink: 0; }
+    aside h3 { color: #38b2ac; margin-bottom: 15px; font-size: 18px; }
+    .filter-box input, .filter-box select {
+      width: 100%; padding: 10px 14px; margin-bottom: 12px;
+      border: 1px solid #d1d5db; border-radius: 22px; background: #fff; outline: none;
+    }
+    .filter-group { margin-top: 10px; font-size: 14px; }
+    .filter-group label { display: block; margin-top: 6px; cursor: pointer; }
+
+    /* شبكة البطاقات */
+    main { flex: 1; display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 20px; }
+    .card {
+      background: #fff; border: 1px solid #e5e7eb; border-radius: 10px;
+      padding: 18px; box-shadow: 0 2px 6px rgba(0,0,0,0.04); transition: 0.2s;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 6px 14px rgba(0,0,0,0.08); }
+    .card-header { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .card-logo {
+      width: 60px; height: 60px; border: 1px solid #e5e7eb; border-radius: 8px;
+      display: flex; align-items: center; justify-content: center; font-weight: bold; color: #38b2ac; font-size: 12px; text-align: center;
+    }
+    .card-title { font-size: 16px; font-weight: bold; color: #1f2937; }
+    .badges { display: flex; gap: 8px; margin-bottom: 12px; }
+    .badge { border: 1px solid #84cc16; color: #4d7c0f; padding: 3px 10px; border-radius: 4px; font-size: 12px; }
+    .info-line { font-size: 13px; color: #4b5563; margin-bottom: 8px; }
+
+    @media (max-width: 768px) { .container { flex-direction: column; } aside { width: 100%; } }
+  </style>
+</head>
+<body>
+
+  <!-- الشريط العلوي -->
+  <header>
+    <div class="top-bar">
+      <div class="logo">
+        <span class="logo-icon"></span>
+        <span>Al Najah Private School</span> <!-- عدّل اسم الإعدادية هنا -->
+      </div>
+      <div class="top-btns">
+        <a href="#" class="btn btn-dark">فضاء التلميذ</a>
+        <a href="#" class="btn btn-teal">تسجيل جديد</a>
+        <a href="#" class="btn btn-yellow">فضاء الأولياء</a>
+      </div>
+    </div>
+
+    <!-- روابط التنقل -->
+    <nav>
+      <a href="#" class="active">الأقسام والمستويات</a>
+      <a href="contact.html">Informations</a>
+    </nav>
+  </header>
+
+  <!-- البانر الرئيسي -->
+  <section class="hero">
+    <h1>Al Najah Private School</h1>
+    <p>مؤسسة تربوية إعدادية خاصة</p> <!-- عدّل الوصف هنا -->
+  </section>
+
+  <!-- عداد النتائج -->
+  <div class="results-count">
+    <strong></strong><!-- عدّل الرقم هنا -->
+  </div>
+
+  <div class="container">
+    <!-- عمود الفلترة الجانبي -->
+    <aside>
+      <h3>تخصيص البحث</h3>
+      <div class="filter-box">
+        <input type="text" id="searchInput" placeholder="ابحث باسم القسم أو المستوى..." onkeyup="filterCards()" />
+        
+        <select id="levelSelect" onchange="filterCards()">
+          <option value="">-- اختر المستوى --</option>
+          <option value="السابعة">السابعة أساسي</option>
+          <option value="الثامنة">الثامنة أساسي</option>
+          <option value="التاسعة">التاسعة أساسي</option>
+          <option value="التاسعة">أولى ثانوي</option>
+          <option value="التاسعة">ثانية ثانوي</option>
+          <option value="التاسعة">ثالثة ثانوي</option>
+          <option value="التاسعة">BAC
+          </option>
+          <!-- أضف مستويات أخرى هنا -->
+        </select>
+
+        <select id="typeSelect" onchange="filterCards()">
+          <option value="">-- النوع --</option>
+          <option value="إعدادي">إعدادي</option>
+          <option value="خاص">خاص</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <strong>نظام الدراسة:</strong>
+        <label><input type="checkbox" checked /> نظام عادي</label>
+        <label><input type="checkbox" /> حصص دعم ومراجعة</label>
+      </div>
+    </aside>
+
+    <!-- شبكة البطاقات -->
+    <main id="cardsContainer">
+
+      <!-- البطاقة 1 (عدّل البيانات بالداخل) -->
+      <div class="card" data-level="السابعة" data-type="إعدادي خاص">
+        <div class="card-header">
+          <div class="card-logo">النجاح<br>7ème</div>
+          <div class="card-title">7ème</div>
+        </div>
+        <div class="badges">
+          <span class="badge">إعدادي</span>
+          <span class="badge">خاص</span>
+        </div>
+        <div class="info-line">Cliquez ici pour accéder aux données de votre classe.</div>
+      </div>
+      <!-- البطاقة 2 (عدّل البيانات بالداخل) -->
+      <div class="card" data-level="الثامنة" data-type="إعدادي خاص">
+        <div class="card-header">
+          <div class="card-logo">النجاح<br>8ème</div>
+          <div class="card-title">8ème</div>
+        </div>
+        <div class="badges">
+          <span class="badge">إعدادي</span>
+          <span class="badge">خاص</span>
+        </div>
+        <div class="info-line">Cliquez ici pour accéder aux données de votre classe.</div>
+      </div>
+            <!-- البطاقة 3 (عدّل البيانات بالداخل) -->
+      <div class="card" data-level="التاسعة" data-type="إعدادي خاص">
+        <div class="card-header">
+          <div class="card-logo">النجاح<br>9ème</div>
+          <div class="card-title">9ème</div>
+        </div>
+        <div class="badges">
+          <span class="badge">إعدادي</span>
+          <span class="badge">خاص</span>
+        </div>
+        <a href="classes/9eme.html">Cliquez ici pour accéder aux données de votre classe</a>
+      </div>
+            <!-- البطاقة 3 (عدّل البيانات بالداخل) -->
+      <div class="card" data-level="التاسعة" data-type="ثانوي خاص">
+        <div class="card-header">
+          <div class="card-logo">النجاح<br>1ère Sec</div>
+          <div class="card-title">1ère Sec</div>
+        </div>
+        <div class="badges">
+          <span class="badge">ثانوي</span>
+          <span class="badge">خاص</span>
+        </div>
+        <div class="info-line">Cliquez ici pour accéder aux données de votre classe.</div>
+      </div>
+      <!-- البطاقة 3 (عدّل البيانات بالداخل) -->
+      <div class="card" data-level="التاسعة" data-type="ثانوي خاص">
+        <div class="card-header">
+          <div class="card-logo">النجاح<br>2ème Sec</div>
+          <div class="card-title">2ème Sec</div>
+        </div>
+        <div class="badges">
+          <span class="badge">ثانوي</span>
+          <span class="badge">خاص</span>
+        </div>
+        <div class="info-line">Cliquez ici pour accéder aux données de votre classe.</div>
+      </div>
+      <!-- البطاقة 3 (عدّل البيانات بالداخل) -->
+      <div class="card" data-level="التاسعة" data-type="ثانوي خاص">
+        <div class="card-header">
+          <div class="card-logo">النجاح<br>3ème Sec</div>
+          <div class="card-title">3ème Sec</div>
+        </div>
+        <div class="badges">
+          <span class="badge">ثانوي</span>
+          <span class="badge">خاص</span>
+        </div>
+        <div class="info-line">Cliquez ici pour accéder aux données de votre classe.</div>
+      </div>
+  <!-- البطاقة 3 (عدّل البيانات بالداخل) -->
+      <div class="card" data-level="التاسعة" data-type="ثانوي خاص">
+        <div class="card-header">
+          <div class="card-logo">النجاح<br>Bac</div>
+          <div class="card-title">Bac</div>
+        </div>
+        <div class="badges">
+          <span class="badge">ثانوي</span>
+          <span class="badge">خاص</span>
+        </div>
+        <div class="info-line">Cliquez ici pour accéder aux données de votre classe.</div>
+      </div>
+      <!-- لتكرار بطاقة جديدة: انسخ أي <div class="card">...</div> وألصقه هنا -->
+
+    </main>
+  </div>
+
+  <!-- سكريبت البحث والفلترة الفورية -->
+  <script>
+    function filterCards() {
+      const search = document.getElementById('searchInput').value.toLowerCase();
+      const level = document.getElementById('levelSelect').value;
+      const type = document.getElementById('typeSelect').value;
+      const cards = document.querySelectorAll('.card');
+
+      cards.forEach(card => {
+        const title = card.querySelector('.card-title').innerText.toLowerCase();
+        const cardLevel = card.getAttribute('data-level');
+        const cardType = card.getAttribute('data-type');
+
+        const matchSearch = title.includes(search);
+        const matchLevel = level === "" || cardLevel === level;
+        const matchType = type === "" || cardType.includes(type);
+
+        card.style.display = (matchSearch && matchLevel && matchType) ? "block" : "none";
+      });
+    }
+  </script>
+
+</body>
+<footer style="padding: 20px 5%; text-align: right; background: #ffffff; border-top: 1px solid #e5e7eb;">
+  <p>powred by biggie</p>
+</footer>
+</html>
